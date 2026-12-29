@@ -2,7 +2,7 @@
 
 Light swings back and forth across four LEDs like a pendulum, with a beep on every beat. Built on a breadboard with an Arduino UNO.
 
-![Four LEDs flashing in turn on a breadboard](images/demo.gif)
+![Four LEDs flashing in turn on a breadboard](demo.gif)
 
 **Status:** circuit built and working, as shown above. The sketch here is a newer version with non-blocking timing. It passed a timing simulation but has not been run on the board yet.
 
@@ -19,7 +19,7 @@ Light swings back and forth across four LEDs like a pendulum, with a beep on eve
 
 ## Wiring
 
-![Wiring diagram](images/wiring.svg)
+![Wiring diagram](wiring.svg)
 
 | Part | Arduino pin | Resistor |
 |---|---|---|
@@ -56,8 +56,8 @@ The order is 1, 2, 3, 4, 3, 2, 1 and so on, so one full swing takes six beats, o
 | Path | What it is |
 |---|---|
 | `arduino-led-pendulum.ino` | The sketch |
-| `images/demo.gif` | The circuit running |
-| `images/wiring.svg` | Wiring diagram |
+| `demo.gif` | The circuit running |
+| `wiring.svg` | Wiring diagram |
 
 ## Next steps
 
